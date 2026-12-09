@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 官方網站與使用說明
+    url: https://www.dimsumbrl.work/
+    about: 瀏覽最新版本下載、常見問題與完整使用指南
+  - name: 電郵聯絡開發團隊
+    url: mailto:dimsumgroup@outlook.com
+    about: 亦可直接寄信至 dimsumgroup@outlook.com 與我們聯絡
